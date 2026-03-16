@@ -16,7 +16,7 @@ tracing-opentelemetry = { version = "0.32", optional = true }
 term-guard = {path = "../term-guard", features = ["all-cloud", "test-utils"]}
 tempfile = "3"
 tokio = { version = "1", features = ["full"] }
-tracing-subscriber = "0.3.22"
+tracing-subscriber = "0.3.23"
 
 [features]
 telemetry = ["term-guard/telemetry", "opentelemetry", "opentelemetry_sdk", "tracing-opentelemetry"]
